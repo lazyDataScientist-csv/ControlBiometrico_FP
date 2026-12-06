@@ -4,9 +4,9 @@ from requests.auth import HTTPDigestAuth
 # ==========================================
 # DATOS ACTUALIZADOS DE TU TERMINAL
 # ==========================================
-IP_TERMINAL = "192.168.1.100"
+IP_TERMINAL = "ip_asignada"
 USUARIO = "admin"
-
+PASSWORD = "contraseña_asignada"
 # ==========================================
 
 BASE_URL = f"http://{IP_TERMINAL}"
