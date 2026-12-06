@@ -6,7 +6,7 @@ from requests.auth import HTTPDigestAuth
 # ==========================================
 IP_TERMINAL = "192.168.1.100"
 USUARIO = "admin"
-PASSWORD = "Dantex1200!."  # <-- Pon aquí la clave nueva que creaste
+
 # ==========================================
 
 BASE_URL = f"http://{IP_TERMINAL}"
